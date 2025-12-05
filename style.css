@@ -1,0 +1,121 @@
+/*Responsividade = adaptar o display a diferentes tamanhos de tela (diferentes dispositivos)*/
+
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+}
+
+.libre-baskerville {
+  font-family: "Libre Baskerville", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  color: #000000;
+  text-shadow: rgba(0, 0, 0, 0.6);
+  background: linear-gradient(to bottom, #00ffb3, #39caff);
+  /*text-shadow: sombreamento no texto*/
+}
+
+header {
+  background: green;
+  padding: 1rem;
+  position: relative;
+  color: white;
+
+}
+
+header h1 {
+  text-align: center;
+  margin: 0;
+}
+
+header img {
+  position: absolute;
+  /*esse position absolute coloca a logo do lado*/
+  top: 1rem;
+  left: 1rem;
+  width: 50px;
+  height: 50px;
+}
+
+header nav {
+  text-align: center;
+}
+
+nav {
+  margin-top: 0.5rem;
+}
+
+nav a {
+  color: #000000;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: bold;
+}
+
+nav a:hover {
+  /*hover muda algo quando passa
+      o cursor do mouse encima*/
+  text-decoration: underline;
+}
+
+section {
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.secao {
+  background-color: rgba(255, 255, 255, 0.6);
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  color: #000000;
+  box-shadow: 0 0 10px #868686;
+  width: 1000px;
+  margin: 0 auto;
+  /* Centraliza horizontalmente */
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+div {
+  background: url("assets/cachoeira.gif");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 100vh;
+}
+
+.secaoinicial {
+  background-color: rgba(255, 255, 255, 0.6);
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  color: #000000;
+  box-shadow: 0 0 10px #868686;
+  height: 10px;
+  width: 1000px;
+  min-height: 40vh;
+  margin: 0 auto;
+  /* Centraliza horizontalmente */
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+footer {
+  background: #ffffff;
+  text-align: center;
+  padding: 1rem;
+}

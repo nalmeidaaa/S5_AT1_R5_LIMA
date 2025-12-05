@@ -1,0 +1,109 @@
+<!-- 
+display: serve para organizar o layout da página   
+display: flex;
+o flex é bastante usado para organizar menu e barra lateral
+flex: vem da palavra flexível (posiciona os itens em linha e em coluna. Eu defino isso com o flex-direction)
+
+display: block;
+ocupa a linha toda, ou seja, os itens ficam na mesma linha
+display: inline;
+possui a quebra de linha
+
+display: inline-blcok;
+cria caixas alinhadas lado a lado
+
+display: grid;
+cria linhas e colunas
+-->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <img src="assets/icon.webp">
+
+        <h1 class="libre-baskerville">Ação verde</h1>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#portifolio">Portifólio</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+
+    <!-- Sobre -->
+    <div>
+        <br><br><br><br><br><br>
+        <section id="sobre" class="secaoinicial">
+            <p>A Ação Verde é uma organização sem fins lucrativos dedicada à preservação ambiental e à construção de um
+                futuro sustentável para todos. Desde a nossa criação, trabalhamos para promover educação ambiental,
+                restauração de áreas degradadas e incentivo a práticas responsáveis tanto em comunidades quanto em
+                empresas.</p>
+
+            <p>Acreditamos que pequenas ações podem gerar grandes transformações. Por isso, desenvolvemos projetos que
+                unem pessoas, tecnologia e natureza, criando impacto real no presente e garantindo qualidade de vida
+                para as próximas gerações.</p>
+        </section>
+    </div>
+    <!-- Serviços -->
+    <section id="servicos" class="secao servicos">
+        <p>A Ação Verde oferece uma série de iniciativas e programas que fortalecem a relação entre sociedade e meio
+            ambiente:</p>
+        <p><strong>• Educação Ambiental</strong><br> Palestras, workshops e oficinas em escolas, empresas e
+            comunidades, abordando temas como reciclagem, economia de água e proteção da fauna.</p>
+        <p><strong>• Reflorestamento e Recuperação de Áreas</strong><br> Ações de plantio de mudas nativas, manejo
+            sustentável e monitoramento de áreas verdes.</p>
+        <p><strong>• Consultoria Socioambiental</strong><br> Apoio a empresas que buscam reduzir seu impacto
+            ambiental através de práticas responsáveis, certificações e projetos sustentáveis.</p>
+        <p><strong>• Projetos Comunitários</strong><br> Mobilização de voluntários, mutirões de limpeza, criação de
+            hortas comunitárias e organização de eventos ambientais.</p>
+        <p>Nosso compromisso é promover mudanças reais, acessíveis e transformadoras.</p>
+    </section>
+
+    <!-- Portifólio -->
+    <section id="portifolio" class="secao portifolio">
+        <p>Conheça alguns dos projetos que marcaram a atuação da Ação Verde nos últimos anos:</p>
+        <p><strong>🌳 Projeto “Raízes do Futuro”</strong><br> Reflorestamento de áreas degradadas em três
+            municípios, totalizando mais de 12 mil mudas plantadas. O projeto envolveu escolas locais e voluntários.
+        </p>
+        <p><strong>🌿 Horta Comunitária “Vida em Verde”</strong><br> Implantação de uma grande horta urbana que hoje
+            abastece 45 famílias e serve como espaço de educação ambiental.</p>
+        <p><strong>🚮 Mutirão “Cidade Limpa”</strong><br> Mobilização de voluntários para coleta de lixo em parques
+            e rios urbanos. Em apenas um ano, mais de 3 toneladas de resíduos foram recolhidos.</p>
+        <p><strong>📚 Programa “Educar para Preservar”</strong><br> Ciclo de palestras e materiais educativos
+            distribuídos para escolas públicas, abordando sustentabilidade de forma prática e lúdica.</p>
+        <p>Cada projeto representa um passo em direção a um mundo mais saudável e equilibrado.</p>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="secao contato">
+        <p>Quer fazer parte dessa transformação? Entre em contato com a Ação Verde e venha contribuir para um
+            planeta mais sustentável.</p>
+        <p><strong>📞 Telefone:</strong> (00) 0000-0000<br> <strong>📧 E-mail:</strong> contato@acaoverde.org</p>
+        <p><strong>📍 Endereço (fictício):</strong><br> Rua das Árvores, 128 – Jardim Natureza<br> São Verdes – SP
+        </p>
+        <p>Estamos prontos para responder suas dúvidas, receber voluntários, parcerias e sugestões. Juntos, podemos
+            fazer muito mais pelo meio ambiente!</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 - Todos os direitos reservados</p>
+    </footer>
+
+</body>
+
+</html>
